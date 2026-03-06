@@ -53,8 +53,9 @@ xiaohongshu-auto-ops/
 ├── requirements.txt      # Python 依赖
 ├── scripts/
 │   ├── render_xhs.py     # 图片渲染（完整）
-│   ├── render_card.py    # 渲染封装（待删除）
-│   └── publish.py        # 发布逻辑（待完善）
+│   ├── render_card.py    # 渲染封装
+│   ├── publish.py        # 发布逻辑（待完善）
+│   └── xhs_browser.py    # 浏览器自动化（待完善）
 ├── assets/
 │   ├── cover.html        # 封面模板
 │   ├── card.html         # 卡片模板
